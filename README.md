@@ -66,7 +66,7 @@ Amazon ECR replaced the self-hosted Nexus registry used in Dev7b. AWS manages th
 
 The deployed image uses the URI format `ACCOUNT_ID.dkr.ecr.eu-west-1.amazonaws.com/python-girls-that-code:1.0`. The image is addressed by registry hostname, region, repository and tag; ECR also displays its digest and image metadata.
 
-For this exercise a private repository was created in **Ireland (`eu-west-1`)**, using ECR's console. Encryption-at-rest and tag-mutability choices are repository configuration considerations; the source notes do not establish a particular production policy.
+For this exercise a private repository was created in **Ireland (`eu-west-1`)**, using ECR's console. Encryption-at-rest and tag-mutability choices are repository configuration considerations.
 
 ![Evidence 01: Private ECR repository created for the Python Girls That Code image](assets/screenshots/01-ecr-private-repository-created.png)
 
